@@ -1,0 +1,21 @@
+{
+  "command": [
+    "gh",
+    "run",
+    "list",
+    "--repo",
+    "Rxd3/week-07-security",
+    "--branch",
+    "main",
+    "--limit",
+    "1",
+    "--json",
+    "status,conclusion,url,headSha,updatedAt"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-07-security",
+  "started_utc": "2026-12-01T07:51:25.431361+00:00",
+  "finished_utc": "2026-12-01T07:51:26.494386+00:00",
+  "exit_code": 0,
+  "stdout": "[{\"conclusion\":\"success\",\"headSha\":\"bbfbc02d2e4c171df152c79c8bfb96daacf44729\",\"status\":\"completed\",\"updatedAt\":\"2026-12-01T07:50:02Z\",\"url\":\"https://github.com/Rxd3/week-07-security/actions/runs/46601582894\"}]\n",
+  "stderr": ""
+}

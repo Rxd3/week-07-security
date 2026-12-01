@@ -1,0 +1,16 @@
+diff --git a/main.py b/main.py
+index 4e0dc30..936d871 100644
+--- a/main.py
++++ b/main.py
+@@ -142,8 +142,9 @@ def summarize_review(body: SummarizeIn):
+     try:
+         resp = requests.post(
+             OLLAMA_URL,
+-            json={"model": "llama3.1:8b", "prompt": prompt, "stream": False},
+-            timeout=60,
++            json={"model": "qwen3:8b", "prompt": prompt, "stream": False,
++                  "think": False, "options": {"temperature": 0, "num_predict": 128}},
++            timeout=120,
+         )
+         return {"summary": resp.json().get("response", "").strip()}
+     except Exception as exc:  # noqa: BLE001

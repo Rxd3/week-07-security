@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:/Users/Rasheed/.local/bin/pip-audit.exe",
+    "-r",
+    "requirements-lock.txt",
+    "--format",
+    "json",
+    "--output",
+    "evidence/dependency-after-results.json"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-07-security",
+  "started_utc": "2026-12-01T07:38:54.575997+00:00",
+  "finished_utc": "2026-12-01T07:39:48.143201+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "No known vulnerabilities found\n"
+}

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:/Users/Rasheed/.local/bin/semgrep.exe",
+    "scan",
+    "--config",
+    "auto",
+    "--metrics",
+    "off",
+    "--json",
+    "--output",
+    "evidence/semgrep-auto-before-results.json",
+    "main.py",
+    "static/index.html",
+    "requirements.txt"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-07-security",
+  "started_utc": "2026-12-01T07:33:35.853872+00:00",
+  "finished_utc": "2026-12-01T07:33:53.655387+00:00",
+  "exit_code": 2,
+  "stdout": "",
+  "stderr": "[00.71][ERROR]: Cannot create auto config when metrics are off. Please allow metrics or run with a specific config.\n"
+}

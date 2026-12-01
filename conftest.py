@@ -1,4 +1,5 @@
 """Keep every test independent and leave the application database untouched."""
+
 import pytest
 import main
 

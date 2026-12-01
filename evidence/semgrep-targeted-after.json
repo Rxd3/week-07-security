@@ -1,0 +1,23 @@
+{
+  "command": [
+    "C:/Users/Rasheed/.local/bin/semgrep.exe",
+    "scan",
+    "--config",
+    ".semgrep.yml",
+    "--metrics",
+    "off",
+    "--error",
+    "--json",
+    "--output",
+    "evidence/semgrep-targeted-after-results.json",
+    "main.py",
+    "requirements.txt",
+    ".env.example"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-07-security",
+  "started_utc": "2026-12-01T07:38:49.959178+00:00",
+  "finished_utc": "2026-12-01T07:38:54.451848+00:00",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "               \n               \n┌─────────────┐\n│ Scan Status │\n└─────────────┘\n  Scanning 3 files tracked by git with 2 Code rules:\n                                                                                                                        \n  Language      Rules   Files          Origin   Rules                                                                   \n ─────────────────────────────        ────────────────                                                                  \n  python            1       1          Custom       2                                                                   \n  <multilang>       1       1                                                                                           \n                                                                                                                        \n                \n                \n┌──────────────┐\n│ Scan Summary │\n└──────────────┘\n✅ Scan completed successfully.\n • Findings: 2 (2 blocking)\n • Rules run: 2\n • Targets scanned: 2\n • Parsed lines: ~100.0%\n • No ignore information available\nRan 2 rules on 2 files: 2 findings.\n"
+}

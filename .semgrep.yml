@@ -1,0 +1,24 @@
+rules:
+  - id: hardcoded-sensitive-configuration
+    languages: [python]
+    severity: ERROR
+    message: Sensitive configuration must come from the environment, not a source literal.
+    metadata:
+      category: security
+      cwe: CWE-798
+    patterns:
+      - pattern: $NAME = "..."
+      - metavariable-regex:
+          metavariable: $NAME
+          regex: (?i).*(api_key|secret_token|password)$
+  - id: confirmed-vulnerable-requests-starter-pin
+    languages: [generic]
+    severity: ERROR
+    message: Requests 2.25.1 is the confirmed vulnerable starter pin; see pip-audit evidence for advisories.
+    metadata:
+      category: security
+      technology: [requests]
+      description: Targeted manifest check, not the commercial Semgrep Supply Chain product.
+    paths:
+      include: [requirements.txt]
+    pattern-regex: '(?m)^requests==2\.25\.1\s*$'

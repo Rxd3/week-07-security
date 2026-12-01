@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-01T07:39:46.520835+00:00",
+  "model": "qwen3:8b",
+  "text": "This book explains Python clearly and has useful exercises for beginners.",
+  "status_code": 200,
+  "response": {
+    "summary": "This book provides a clear explanation of Python with helpful exercises suitable for beginners."
+  }
+}

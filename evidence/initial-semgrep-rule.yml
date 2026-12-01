@@ -1,0 +1,15 @@
+# The original local rule had an overly broad nested string match. Kept to
+# explain the two false positives in semgrep-targeted-after-results.json.
+rules:
+  - id: hardcoded-sensitive-configuration
+    languages: [python]
+    severity: ERROR
+    message: Sensitive configuration must come from the environment, not a source literal.
+    patterns:
+      - pattern: $NAME = $VALUE
+      - metavariable-regex:
+          metavariable: $NAME
+          regex: (?i).*(api_key|secret_token|password)$
+      - metavariable-pattern:
+          metavariable: $VALUE
+          pattern: '"..."'

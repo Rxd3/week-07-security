@@ -1,4 +1,5 @@
 [tool.black]
+extend-exclude = "(^|/)evidence/"
 target-version = ["py312"]
 line-length = 88
 

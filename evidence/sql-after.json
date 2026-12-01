@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-01T07:38:54.397353+00:00",
+  "results": [
+    {
+      "query": "Python",
+      "status_code": 200,
+      "response": [
+        {
+          "id": 1,
+          "title": "Python Crash Course",
+          "author": "Eric Matthes"
+        }
+      ]
+    },
+    {
+      "query": "no-such-title",
+      "status_code": 200,
+      "response": []
+    },
+    {
+      "query": "no-such-title' OR 1=1 --",
+      "status_code": 200,
+      "response": []
+    }
+  ]
+}

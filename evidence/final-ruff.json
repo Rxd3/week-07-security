@@ -1,0 +1,15 @@
+{
+  "command": [
+    "week-07-security/.venv/Scripts/python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "."
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-07-security",
+  "started_utc": "2026-12-01T07:45:13.723625+00:00",
+  "finished_utc": "2026-12-01T07:45:13.919777+00:00",
+  "exit_code": 0,
+  "stdout": "All checks passed!\n",
+  "stderr": ""
+}

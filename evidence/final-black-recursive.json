@@ -1,0 +1,15 @@
+{
+  "command": [
+    "week-07-security/.venv/Scripts/python.exe",
+    "-m",
+    "black",
+    "--check",
+    "."
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-07-security",
+  "started_utc": "2026-12-01T07:49:35.797229+00:00",
+  "finished_utc": "2026-12-01T07:49:36.240494+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "All done! \\u2728 \\U0001f370 \\u2728\n4 files would be left unchanged.\n"
+}
